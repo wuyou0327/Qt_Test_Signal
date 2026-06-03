@@ -7,9 +7,24 @@ MainWindow::MainWindow(QWidget *parent) :
 {
     ui->setupUi(this);
     //连接信号槽
+
+    /*
+        信号：Comeon(QString&)
+        信号处理方式ComeonGuys(QString&)
+    */
+
+    //多个槽来显示一个信号
     //connect(this,SIGNAL(Comeon(QString&)),this\
-            ,SLOT(ComeonGuys(QString&)));
+    //        ,SLOT(ComeonGuys(QString&)));
+    //connect(this,SIGNAL(Comeon(QString&)),this\
+    //        ,SLOT(ComeChina()));
+    //connect(this,SIGNAL(Comeon(QString&)),this\
+            ,SLOT(ComeWuyou()));
+
+    //第二种方式
     connect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
+    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeChina);
+    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeWuyou);
 
 }
 
@@ -40,4 +55,14 @@ void MainWindow::on_libaiBtn_clicked()
 void MainWindow::ComeonGuys(QString &str)
 {
     qDebug() <<str;
+}
+
+void MainWindow::ComeChina()
+{
+    qDebug()<<"加油,争取下一个世界杯";
+}
+
+void MainWindow::ComeWuyou()
+{
+    qDebug()<<"加油,你是最棒的！";
 }

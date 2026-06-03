@@ -26,6 +26,8 @@ private slots:
     void on_libaiBtn_clicked();
 
     void ComeonGuys(QString &str);
+    void ComeChina();
+    void ComeWuyou();
 
 private:
     Ui::MainWindow *ui;

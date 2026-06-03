@@ -16,8 +16,11 @@ public:
     ~MainWindow();
 
 signals:
+    //信号只定义，不需要也不能实现
     void Comeon(QString &str);
-
+    void Comeon2(); //测试多个信号连接一个槽
+    void Comeon3();
+    void Comeon4();
 private slots:
     void on_zhaoyunBtn_clicked();
 
@@ -26,7 +29,7 @@ private slots:
     void on_libaiBtn_clicked();
 
     void ComeonGuys(QString &str);
-    void ComeChina();
+    void ComeChina(QString &str);
     void ComeWuyou();
 
 private:

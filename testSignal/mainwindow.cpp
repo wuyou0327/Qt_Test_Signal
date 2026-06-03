@@ -22,10 +22,15 @@ MainWindow::MainWindow(QWidget *parent) :
             ,SLOT(ComeWuyou()));
 
     //第二种方式
-    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
-    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeChina);
-    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeWuyou);
+    //connect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
+    //connect(this,&MainWindow::Comeon,this,&MainWindow::ComeChina);
+    //connect(this,&MainWindow::Comeon,this,&MainWindow::ComeWuyou);
 
+    //有一个信号响应多个槽函数
+    connect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
+    connect(this,&MainWindow::Comeon2,this,&MainWindow::ComeWuyou);
+    connect(this,&MainWindow::Comeon3,this,&MainWindow::ComeWuyou);
+    connect(this,&MainWindow::Comeon4,this,&MainWindow::ComeWuyou);
 }
 
 MainWindow::~MainWindow()
@@ -37,6 +42,9 @@ void MainWindow::on_zhaoyunBtn_clicked()
 {
     QString str("赵云");
     emit Comeon(str);
+    emit Comeon2();
+    emit Comeon3();
+    emit Comeon4();
 }
 
 void MainWindow::on_diaochangBtn_clicked()
@@ -57,7 +65,7 @@ void MainWindow::ComeonGuys(QString &str)
     qDebug() <<str;
 }
 
-void MainWindow::ComeChina()
+void MainWindow::ComeChina(QString &str)
 {
     qDebug()<<"加油,争取下一个世界杯";
 }

@@ -31,6 +31,11 @@ MainWindow::MainWindow(QWidget *parent) :
     connect(this,&MainWindow::Comeon2,this,&MainWindow::ComeWuyou);
     connect(this,&MainWindow::Comeon3,this,&MainWindow::ComeWuyou);
     connect(this,&MainWindow::Comeon4,this,&MainWindow::ComeWuyou);
+
+    //通过Comeno信号触发Comeno2信号
+    connect(this,SIGNAL(Comeon(QString&)),this,SIGNAL(Comeon2()));
+    //
+    connect(this,SIGNAL(Comeon2()),this,SLOT(ComePeople()));
 }
 
 MainWindow::~MainWindow()
@@ -72,5 +77,10 @@ void MainWindow::ComeChina(QString &str)
 
 void MainWindow::ComeWuyou()
 {
-    qDebug()<<"加油,你是最棒的！";
+    qDebug()<<"wuyou加油,你是最棒的！";
+}
+
+void MainWindow::ComePeople()
+{
+    qDebug()<<"这是一个信号触发的新的信号！";
 }

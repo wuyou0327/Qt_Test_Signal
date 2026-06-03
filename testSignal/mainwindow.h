@@ -31,7 +31,7 @@ private slots:
     void ComeonGuys(QString &str);
     void ComeChina(QString &str);
     void ComeWuyou();
-
+    void ComePeople();
 private:
     Ui::MainWindow *ui;
 };

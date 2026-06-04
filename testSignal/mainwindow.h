@@ -34,6 +34,10 @@ private slots:
     void ComePeople();
     void on_disconnectBtn_clicked();
 
+    void on_disconnectAllButton_clicked();
+
+    void on_pushButton_clicked();
+
 private:
     Ui::MainWindow *ui;
 };

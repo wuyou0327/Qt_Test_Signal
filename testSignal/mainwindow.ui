@@ -17,8 +17,8 @@
    <widget class="QPushButton" name="zhaoyunBtn">
     <property name="geometry">
      <rect>
-      <x>90</x>
-      <y>200</y>
+      <x>120</x>
+      <y>100</y>
       <width>111</width>
       <height>31</height>
      </rect>
@@ -30,8 +30,8 @@
    <widget class="QPushButton" name="libaiBtn">
     <property name="geometry">
      <rect>
-      <x>230</x>
-      <y>200</y>
+      <x>260</x>
+      <y>100</y>
       <width>101</width>
       <height>31</height>
      </rect>
@@ -43,8 +43,8 @@
    <widget class="QPushButton" name="diaochangBtn">
     <property name="geometry">
      <rect>
-      <x>350</x>
-      <y>200</y>
+      <x>380</x>
+      <y>100</y>
       <width>121</width>
       <height>31</height>
      </rect>
@@ -56,14 +56,40 @@
    <widget class="QPushButton" name="disconnectBtn">
     <property name="geometry">
      <rect>
-      <x>90</x>
-      <y>270</y>
+      <x>120</x>
+      <y>170</y>
       <width>381</width>
       <height>31</height>
      </rect>
     </property>
     <property name="text">
      <string>断开一个信号与一个槽</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="disconnectAllButton">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>230</y>
+      <width>381</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>断开一个信号所有的槽</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>280</y>
+      <width>381</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>断开指定对象所有信号与指定对象的所有槽</string>
     </property>
    </widget>
   </widget>

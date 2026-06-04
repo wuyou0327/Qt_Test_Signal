@@ -93,3 +93,18 @@ void MainWindow::on_disconnectBtn_clicked()
     disconnect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
 
 }
+
+void MainWindow::on_disconnectAllButton_clicked()
+{
+    qDebug()<<"断开Comeon信号所有的槽连接";
+    disconnect(this,&MainWindow::Comeon,0,0);
+}
+//断开所有信号与其响应的所有槽连接
+void MainWindow::on_pushButton_clicked()
+{
+     qDebug()<<"断开this所有信号与this响应的所有槽连接";
+     disconnect(this,0,this,0);
+
+     //断开this对象的所有信号
+     disconnect(this,0,0,0);
+}

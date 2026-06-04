@@ -32,6 +32,8 @@ private slots:
     void ComeChina(QString &str);
     void ComeWuyou();
     void ComePeople();
+    void on_disconnectBtn_clicked();
+
 private:
     Ui::MainWindow *ui;
 };

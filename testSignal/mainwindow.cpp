@@ -84,3 +84,12 @@ void MainWindow::ComePeople()
 {
     qDebug()<<"这是一个信号触发的新的信号！";
 }
+//断开一个信号与一个槽
+void MainWindow::on_disconnectBtn_clicked()
+{
+    qDebug()<<"断开Comeon信号与 ComeGuys的连接";
+    //这里注意:连接方式与断开方式要一致，就像new和delete malloc free
+    //disconnect(this,SIGNAL(Comeon(QString&)),this,SLOT(ComeonGuys(QString&)));
+    disconnect(this,&MainWindow::Comeon,this,&MainWindow::ComeonGuys);
+
+}
